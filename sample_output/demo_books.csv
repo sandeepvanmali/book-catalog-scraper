@@ -1,0 +1,4 @@
+title,price_gbp,rating,availability,product_url
+Data Pipelines & Testing,24.50,4,In stock,https://books.toscrape.com/catalogue/demo-data-pipelines/index.html
+Python Basics,18.25,3,In stock,https://books.toscrape.com/catalogue/demo-python/index.html
+Embedded Data Systems,32.00,5,Out of stock,https://books.toscrape.com/catalogue/demo-embedded/index.html

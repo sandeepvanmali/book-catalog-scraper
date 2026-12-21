@@ -1,0 +1,19 @@
+{
+  "source": "https://books.toscrape.com/",
+  "pages_processed": 2,
+  "unique_books": 40,
+  "rejected_records": 0,
+  "average_price_gbp": "34.96",
+  "lowest_price_gbp": "12.84",
+  "highest_price_gbp": "57.25",
+  "rating_counts": {
+    "1": 9,
+    "2": 6,
+    "3": 9,
+    "4": 6,
+    "5": 10
+  },
+  "availability_counts": {
+    "In stock": 40
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "offline illustrative fixtures",
+  "pages_processed": 2,
+  "unique_books": 3,
+  "rejected_records": 0,
+  "average_price_gbp": "24.92",
+  "lowest_price_gbp": "18.25",
+  "highest_price_gbp": "32.00",
+  "rating_counts": {
+    "3": 1,
+    "4": 1,
+    "5": 1
+  },
+  "availability_counts": {
+    "In stock": 2,
+    "Out of stock": 1
+  }
+}
